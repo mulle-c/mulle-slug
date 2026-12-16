@@ -1,3 +1,17 @@
+### 0.2.2
+
+
+* dependency/library resolution is now skipped while `LINK_PHASE` is off, so a parallel multi-phase craft no longer aborts with `"MULLE__FOO__LIBRARY` was not found"
+* header-only (INTERFACE) libraries now clear `LIBRARY_COMPILE_TARGET` and `LIBRARY_LINK_TARGET,` preventing "target ... is not built by this project" errors and stale targets leaking in from a previous library
+
+
+
+
+
+* Add FetchContent recipes for mulle-c11, mulle-allocator and mulle-data
+* Add a 100% coverage badge to the release table
+* Refresh the dependency overview graph, which no longer shows an xxhash.h dependency
+
 ### 0.2.1
 
 
